@@ -2,7 +2,7 @@
 
 Hikari is a photo editor I built for my own travel photos, and this is where you can download it for **Windows** and **Android**.
 
-The source code is in a private repository. This repo only holds the latest installer and APK, in [Releases](../../releases/latest).
+The source code is in a private repository. This repo only holds the latest Windows installer and Android APK.
 
 ![Hikari in use: changing white balance and exposure, previewing presets, then a split before and after](docs/hikari.gif)
 
@@ -20,10 +20,12 @@ Everything stays on your device. Nothing is uploaded.
 
 ## Download
 
-| | File | |
+Version 0.4.0:
+
+| | Download | SHA-256 |
 |---|---|---|
-| **Windows** 10 or 11, 64-bit | `Hikari-Setup-<version>.exe` | [Latest release](../../releases/latest) |
-| **Android** phone or tablet | `Hikari-Android-<version>.apk` | [Latest release](../../releases/latest) |
+| **Windows** 10 or 11, 64-bit | [Hikari-Setup-0.4.0.exe](../../raw/main/Hikari-Setup-0.4.0.exe) (79 MB) | `876be2c2…a250d5` |
+| **Android** phone or tablet | [Hikari-Android-0.4.0.apk](../../raw/main/Hikari-Android-0.4.0.apk) (4.5 MB) | `06b43c74…5d59ce` |
 
 ### Windows
 
